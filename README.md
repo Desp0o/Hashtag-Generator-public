@@ -32,4 +32,4 @@ The user can save the generated tags to favorites and manage history.
 <img width="250" alt="1" src="https://github.com/user-attachments/assets/423c6d8d-d2b8-4b0e-9471-ad121a1dc0e0" />
 
 ## Demo 🎥
-[Demo Video](https://youtube.com/shorts/-mOrKAE6frk)
+[Demo Video](https://www.youtube.com/shorts/x_cErEoxAYQ)
